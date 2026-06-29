@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-android: #3ddc84;
+  --color-android-dark: #2bb56c;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #09090b;
+  color: #fff;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
+}
+
+/* Timeline alternating layout */
+.tl-card-left {
+  margin-left: 3.5rem;
+}
+
+.tl-card-right {
+  margin-left: 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .tl-card-left {
+    margin-left: 0;
+    margin-right: calc(50% + 2rem);
+  }
+
+  .tl-card-right {
+    margin-left: calc(50% + 2rem);
+  }
+}
